@@ -1,0 +1,6 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# DSH US stock market bundle patch. Registers Host-side agent tools and ships
+# an optional Web Client half that renders get_history as a candlestick chart.
+- insert:
+    - id: us-stocks
+      name: dsh-us-stocks

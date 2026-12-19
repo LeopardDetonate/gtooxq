@@ -1,0 +1,9 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+node_modules/
+lib/
+.build/
+*.tgz
+.DS_Store
+
+# Development notes, not part of the published package
+PLANNING.md
